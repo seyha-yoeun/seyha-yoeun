@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0D1117%2C100%3A10B981&height=296&section=header&text=Yoeun%20Seyha&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Header banner" />
+
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=500&size=40&pause=1000&color=10B981&center=true&vCenter=true&width=800&height=88&lines=Full-Stack%20Developer;Building%20things%20for%20the%20web;Always%20learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=500&size=24&pause=1500&color=10B981&center=true&vCenter=true&width=800&height=60&lines=Curious%20by%20Nature.%20Built%20by%20Code.;Turning%20Ideas%20into%20Systems;Understanding%20How%20Things%20Work;Always%20Learning.%20Always%20Building." alt="Typing SVG" />
 </p>
 
 ## About Me
@@ -57,6 +57,4 @@ I'm Yoeun Seyha, an aspiring Full-Stack Developer passionate about building soft
 <p align="center">
   <img src="https://raw.githubusercontent.com/seyha-yoeun/seyha-yoeun/output/github-snake.svg" alt="Contribution snake" />
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0D1117%2C100%3A10B981&height=296&section=footer&animation=fadeIn" width="100%" alt="Footer banner" />
 
