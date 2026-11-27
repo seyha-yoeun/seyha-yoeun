@@ -1,3 +1,4 @@
+
 name: Generate contribution snake
 
 on:
@@ -14,14 +15,81 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=%2310B981&color_dots=%230D1117,%23064E3B,%23047857,%23059669,%2310B981
+            dist/github-snake-raw.svg?color_snake=%2334D399&color_dots=%230D1117,%23064E3B,%23047857,%23059669,%2310B981
 
-      - uses: crazy-max/ghaction-github-pages@v4
+      - name: Wrap snake in dark container
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          path = Path("dist/github-snake-raw.svg")
+          svg = path.read_text()
+
+          viewbox = re.search(r'viewBox="([^"]+)"', svg)
+          if not viewbox:
+              raise SystemExit("Could not find SVG viewBox")
+
+          _, _, width, height = map(float, viewbox.group(1).split())
+
+          padding = 28
+          header_height = 48
+          footer_height = 28
+
+          card_width = width + padding * 2
+          card_height = height + padding * 2 + header_height + footer_height
+
+          content = re.sub(r'<\?xml[^>]*\?>', '', svg)
+          content = re.sub(r'<svg[^>]*>', '', content, count=1)
+          content = re.sub(r'</svg>\s*$', '', content)
+
+          wrapped = f'''<svg xmlns="http://www.w3.org/2000/svg"
+            width="100%" viewBox="0 0 {card_width} {card_height}"
+            role="img" aria-label="GitHub contribution snake">
+            <rect width="100%" height="100%" rx="16"
+              fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+
+            <rect x="0" y="0" width="4" height="{card_height}"
+              rx="2" fill="#10B981"/>
+
+            <text x="{padding}" y="34"
+              fill="#34D399" font-family="monospace"
+              font-size="15" font-weight="600"
+              letter-spacing="1.5">CONTRIBUTION SNAKE</text>
+
+            <circle cx="{card_width - padding - 5}" cy="29"
+              r="5" fill="#10B981"/>
+
+            <text x="{card_width - padding - 17}" y="34"
+              fill="#8B949E" font-family="monospace"
+              font-size="10" text-anchor="end">LIVE ACTIVITY</text>
+
+            <g transform="translate({padding}, {header_height + padding})">
+              {content}
+            </g>
+
+            <text x="{padding}" y="{card_height - 14}"
+              fill="#8B949E" font-family="monospace"
+              font-size="10">A LITTLE PROGRESS EVERY DAY.</text>
+
+            <text x="{card_width - padding}" y="{card_height - 14}"
+              fill="#10B981" font-family="monospace"
+              font-size="10" text-anchor="end">seyha-yoeun</text>
+          </svg>'''
+
+          Path("dist/github-snake.svg").write_text(wrapped)
+          path.unlink()
+          PY
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
