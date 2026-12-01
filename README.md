@@ -29,30 +29,13 @@ I'm Yoeun Seyha, an aspiring Full-Stack Developer passionate about building soft
 | 📱 **Mobile** | <img src="https://skillicons.dev/icons?i=androidstudio" /> |
 
 ## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=seyha-yoeun&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seyha-yoeun&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=seyha-yoeun&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Stars-C%20%C2%B7%201-8B949E?style=for-the-badge&labelColor=1A1B27&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCOTQ5RSI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Stars trophy: C" />
-  <img src="https://img.shields.io/badge/Commits-AAA%20%C2%B7%20719-B8C4D6?style=for-the-badge&labelColor=1A1B27&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Commits trophy: AAA" />
-  <img src="https://img.shields.io/badge/Pull%20Requests-AAA%20%C2%B7%20161-B8C4D6?style=for-the-badge&labelColor=1A1B27&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Pull Requests trophy: AAA" />
-  <img src="https://img.shields.io/badge/Followers-C%20%C2%B7%202-8B949E?style=for-the-badge&labelColor=1A1B27&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCOTQ5RSI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Followers trophy: C" />
-  <img src="https://img.shields.io/badge/Repositories-A%20%C2%B7%2027-B8C4D6?style=for-the-badge&labelColor=1A1B27&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Repositories trophy: A" />
-  <img src="https://img.shields.io/badge/Experience-B%20%C2%B7%201%20yr-CD7F32?style=for-the-badge&labelColor=1A1B27&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0NEN0YzMiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Experience trophy: B" />
-</p>
+
 
 ## Contribution Activity
-
-<p align="center">
-  <img src="https://quickchart.io/chart?v=2&w=850&h=280&devicePixelRatio=2&f=png&bkg=%230D1117&c=%7B%22type%22%3A%22line%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Oct%2029%22%2C%22Oct%2030%22%2C%22Oct%2031%22%2C%22Nov%201%22%2C%22Nov%202%22%2C%22Nov%203%22%2C%22Nov%204%22%2C%22Nov%205%22%2C%22Nov%206%22%2C%22Nov%207%22%2C%22Nov%208%22%2C%22Nov%209%22%2C%22Nov%2010%22%2C%22Nov%2011%22%2C%22Nov%2012%22%2C%22Nov%2013%22%2C%22Nov%2014%22%2C%22Nov%2015%22%2C%22Nov%2016%22%2C%22Nov%2017%22%2C%22Nov%2018%22%2C%22Nov%2019%22%2C%22Nov%2020%22%2C%22Nov%2021%22%2C%22Nov%2022%22%2C%22Nov%2023%22%2C%22Nov%2024%22%2C%22Nov%2025%22%2C%22Nov%2026%22%2C%22Nov%2027%22%5D%2C%22datasets%22%3A%5B%7B%22data%22%3A%5B3%2C21%2C36%2C27%2C12%2C2%2C3%2C136%2C2%2C88%2C11%2C10%2C9%2C3%2C4%2C2%2C4%2C9%2C8%2C5%2C1%2C36%2C13%2C48%2C7%2C3%2C3%2C3%2C3%2C1%5D%2C%22borderColor%22%3A%22%2310B981%22%2C%22backgroundColor%22%3A%22rgba(16%2C185%2C129%2C0.15)%22%2C%22pointBackgroundColor%22%3A%22%2334D399%22%2C%22pointRadius%22%3A3%2C%22borderWidth%22%3A2%2C%22lineTension%22%3A0.35%2C%22fill%22%3Atrue%7D%5D%7D%2C%22options%22%3A%7B%22legend%22%3A%7B%22display%22%3Afalse%7D%2C%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22Contributions%20%C2%B7%20Oct%2029%20%E2%80%93%20Nov%2027%22%2C%22fontColor%22%3A%22%23A7F3D0%22%2C%22fontSize%22%3A16%7D%2C%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22fontColor%22%3A%22%23A7F3D0%22%2C%22maxRotation%22%3A0%2C%22autoSkipPadding%22%3A12%7D%2C%22gridLines%22%3A%7B%22color%22%3A%22rgba(148%2C163%2C184%2C0.12)%22%7D%7D%5D%2C%22yAxes%22%3A%5B%7B%22ticks%22%3A%7B%22fontColor%22%3A%22%23A7F3D0%22%2C%22beginAtZero%22%3Atrue%2C%22precision%22%3A0%7D%2C%22gridLines%22%3A%7B%22color%22%3A%22rgba(148%2C163%2C184%2C0.12)%22%7D%7D%5D%7D%7D%7D" width="100%" alt="Contribution graph" />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/seyha-yoeun/seyha-yoeun/output/github-snake.svg" alt="Contribution snake" />
